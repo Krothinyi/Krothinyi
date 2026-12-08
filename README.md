@@ -9,7 +9,7 @@ Hi, I'm Krothinyi Medeo, a Master's student at IIT Jodhpur with an interest in M
 
 I'm passionate about exploring AI-driven solutions, developing intelligent systems, and applying computational techniques to solve real-world problems.
 
-**Tech Stack:** [Programming Languages], [ML/DL Frameworks], [Tools and Technologies].
+**Tech Stack:** Python, C/C++, R, SQL, MATLAB, PyTorch, TensorFlow, Scikit-learn, and Streamlit.
 </p>
 
 <details open>
