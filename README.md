@@ -1,4 +1,3 @@
-```html
 <div align="center">
 
 # 👋 Hi, I'm Krothinyi Medeo
@@ -51,4 +50,3 @@ I'm passionate about exploring AI-driven solutions, developing intelligent syste
   </p>
 
 </details>
-```
